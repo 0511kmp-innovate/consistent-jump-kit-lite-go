@@ -1,0 +1,16 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "011-jump-consistent-hash-and-maglev",
+  "repoNumber": 11,
+  "stack": "go",
+  "edition": "lite",
+  "pipelineStages": [
+    "Hash abstraction",
+    "routing tables",
+    "membership updates",
+    "routing API"
+  ],
+  "verificationStrategy": "Deterministic mapping; node churn; distribution/throughput tests",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
